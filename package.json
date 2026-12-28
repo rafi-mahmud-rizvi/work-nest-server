@@ -1,0 +1,46 @@
+{
+  "name": "work-nest-server",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Rafi Mahmud Rizvi",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafi-mahmud-rizvi/work-nest-server.git"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rafi-mahmud-rizvi/work-nest-server/issues"
+  },
+  "homepage": "https://github.com/rafi-mahmud-rizvi/work-nest-server#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-session": "^2.1.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "passport": "^0.7.0",
+    "passport-google-oauth": "^2.0.0",
+    "passport-local": "^1.0.0",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-session": "^2.0.49",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/passport": "^1.0.17",
+    "@types/passport-google-oauth": "^1.0.45",
+    "@types/passport-local": "^1.0.38",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
